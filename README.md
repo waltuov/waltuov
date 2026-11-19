@@ -4,7 +4,7 @@ what i like most is going deep on one hard problem for hours: reverse engineerin
 
 ### my own work
 
-- [Bloxsmith](https://bloxsmith.net): ai ui generation for roblox studio. describe an interface, refine it in chat, and sync the editable result into your game. 21k+ signups so far.
+- [Bloxsmith](https://bloxsmith.net): ai ui generation for roblox studio. describe an interface, refine it in chat, and sync the editable result into your game. 22k+ signups so far.
 - local inference: deployed and tuned big open-weight moe models on 4x pro 6000 blackwell gpus, served with sglang.
 
 ### open source
