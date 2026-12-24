@@ -1,4 +1,4 @@
-hi, i'm waltu. ai products and rust build tooling.
+hi, i'm waltu. ran everything from proxy services and automation bots to ai products, now also into rust build tooling.
 
 running [Bloxsmith](https://bloxsmith.net), ai ui generation for roblox studio with almost 24k signups and around 1,500 paying customers. also deployed and tuned big open-weight moe models on 4x pro 6000 blackwell gpus, served with sglang.
 
